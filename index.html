@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego del Número Mágico</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="contenedor">
+    <h1>🎯 Juego del Número Mágico</h1>
+
+    <p id="feedback" class="mensaje neutral">Ingresa un número entre 1 y 100</p>
+
+    <input type="number" id="entrada" min="1" max="100" placeholder="Escribe tu número">
+    <button id="intentar">Intentar</button>
+    <button id="reiniciar" style="display:none;">Jugar de nuevo</button>
+
+    <p>Intentos restantes: <span id="intentosRestantes">5</span></p>
+    <div id="historial" class="historial"></div>
+
+    <button id="modoOscuro">🌙 Modo Oscuro</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
